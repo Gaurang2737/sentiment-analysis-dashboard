@@ -47,10 +47,8 @@ This decoupled architecture is a common pattern in big data systems and demonstr
 ## 🚀 How to Run
 
 ### Prerequisites
-
-* Python 3.8+
-
-* The "Amazon Fine Food Reviews" dataset from Kaggle, saved as `Reviews.csv` in the project root.
+- Python 3.8+
+- **The "Amazon Fine Food Reviews" dataset from Kaggle.** You must download this yourself and place the `Reviews.csv` file in the project's root folder. You can find it here: [https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews](https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews)
 
 ### 1. Clone the Repository
 
