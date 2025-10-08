@@ -1,0 +1,16 @@
+# .gitignore
+
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.idea/
+
+# Temporary and large data files
+live_stream.csv
+Reviews.csv
